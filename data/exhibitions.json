@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28",
+  "generatedAt": "2026-12-01",
   "origin": {
     "hospital": "건국대학교병원 (서울 광진구 화양동, 건대입구역 인근)",
     "lat": 37.5407,
@@ -1875,6 +1875,42 @@
         "channel": "널 위한 문화예술"
       },
       "submittedAt": "2026-11-28T00:46:42.305Z"
+    },
+    {
+      "id": "이상한-나라의-앨리스-크리스티나-마키바-띠아트뮤지엄-홍대-q9o8",
+      "title": "이상한 나라의 앨리스 : 크리스티나 마키바",
+      "artist": "크리스티나 마키바",
+      "venue": "띠아트뮤지엄 홍대",
+      "address": "서울특별시 마포구 양화로16길 14-16",
+      "color": "#C9426F",
+      "colorSoft": "#FCE9F0",
+      "lat": 37.5527617,
+      "lng": 126.9200478,
+      "period": {
+        "start": "2026-11-20",
+        "end": "2027-04-18"
+      },
+      "hours": "10:30–19:00 (입장 마감 18:00)",
+      "closedDay": "",
+      "nightOpen": null,
+      "admission": null,
+      "transit": {
+        "text": "약 60분",
+        "note": "건대입구 기준 직선거리 추정치(자동 등록, 실제 대중교통 경로 아님)"
+      },
+      "features": [
+        "동화 같은 풍경 사진",
+        "AI를 사용하지 않은 연출 사진",
+        "환상적인 드레스와 인물 표현"
+      ],
+      "videoHighlights": [],
+      "artistIntro": null,
+      "video": {
+        "url": "https://www.youtube.com/watch?v=4H5Sp2gigtw",
+        "title": "동화 속에 들어온 줄… 🫢 올겨울 꼭 봐야 할 ‘이 전시’",
+        "channel": "널 위한 문화예술"
+      },
+      "submittedAt": "2026-12-01T00:46:38.833Z"
     }
   ]
 }
