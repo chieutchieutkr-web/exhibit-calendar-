@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04",
+  "generatedAt": "2026-12-05",
   "origin": {
     "hospital": "건국대학교병원 (서울 광진구 화양동, 건대입구역 인근)",
     "lat": 37.5407,
@@ -2028,6 +2028,38 @@
         "channel": "아츠앤트래블"
       },
       "submittedAt": "2026-12-04T00:46:40.973Z"
+    },
+    {
+      "id": "조르조-모란디-더현대-서울-alt-1-pxk2",
+      "title": "조르조 모란디",
+      "artist": "조르조 모란디",
+      "venue": "더현대 서울 ALT.1",
+      "address": "서울 영등포구 여의대로 108, 6층",
+      "color": "#B08968",
+      "colorSoft": "#F3EAE0",
+      "lat": 37.5260667,
+      "lng": 126.9289154,
+      "period": {
+        "start": "2026-11-21",
+        "end": "2027-03-01"
+      },
+      "hours": null,
+      "closedDay": "",
+      "nightOpen": null,
+      "admission": null,
+      "transit": {
+        "text": "약 55분",
+        "note": "건대입구 기준 직선거리 추정치(자동 등록, 실제 대중교통 경로 아님)"
+      },
+      "features": [],
+      "videoHighlights": [],
+      "artistIntro": null,
+      "video": {
+        "url": "https://www.youtube.com/watch?v=BGSO_BDUnxQ",
+        "title": "드디어 한국에 상륙한 이탈리아 거장 전시 리뷰🔥",
+        "channel": "널 위한 문화예술"
+      },
+      "submittedAt": "2026-12-05T00:46:38.505Z"
     }
   ]
 }
