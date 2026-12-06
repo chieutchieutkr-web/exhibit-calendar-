@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05",
+  "generatedAt": "2026-12-06",
   "origin": {
     "hospital": "건국대학교병원 (서울 광진구 화양동, 건대입구역 인근)",
     "lat": 37.5407,
@@ -2060,6 +2060,102 @@
         "channel": "널 위한 문화예술"
       },
       "submittedAt": "2026-12-05T00:46:38.505Z"
+    },
+    {
+      "id": "레픽-아나돌-기계-기억-우주-퐁피두센터-한화-sg7r",
+      "title": "레픽 아나돌, 기계 기억: 우주",
+      "artist": "레픽 아나돌",
+      "venue": "퐁피두센터 한화",
+      "address": "서울특별시 영등포구 63로 50 63빌딩 별관",
+      "color": "#5C8A3A",
+      "colorSoft": "#EAF1E2",
+      "lat": 37.5204245,
+      "lng": 126.9397105,
+      "period": {
+        "start": "2026-12-12",
+        "end": "2027-03-28"
+      },
+      "hours": null,
+      "closedDay": "",
+      "nightOpen": null,
+      "admission": null,
+      "transit": {
+        "text": "약 55분",
+        "note": "건대입구 기준 직선거리 추정치(자동 등록, 실제 대중교통 경로 아님)"
+      },
+      "features": [],
+      "videoHighlights": [],
+      "artistIntro": null,
+      "video": {
+        "url": "https://www.youtube.com/watch?v=j585e7O0fVM",
+        "title": "📌2026년 마지막 달, 12월 전시 추천 4곳파리로 간 화가들부터 AI 아티스트까지",
+        "channel": "아츠앤트래블"
+      },
+      "submittedAt": "2026-12-06T00:46:42.958Z"
+    },
+    {
+      "id": "적응의-역학-서울시립-남서울미술관-g1rc",
+      "title": "적응의 역학",
+      "artist": "<UNKNOWN>",
+      "venue": "서울시립 남서울미술관",
+      "address": "서울특별시 관악구 남부순환로 2076 서울시립미술관",
+      "color": "#B08968",
+      "colorSoft": "#F3EAE0",
+      "lat": 37.4760645,
+      "lng": 126.9795205,
+      "period": {
+        "start": "2026-12-09",
+        "end": "2027-04-11"
+      },
+      "hours": null,
+      "closedDay": "",
+      "nightOpen": null,
+      "admission": null,
+      "transit": {
+        "text": "약 50분",
+        "note": "건대입구 기준 직선거리 추정치(자동 등록, 실제 대중교통 경로 아님)"
+      },
+      "features": [],
+      "videoHighlights": [],
+      "artistIntro": null,
+      "video": {
+        "url": "https://www.youtube.com/watch?v=j585e7O0fVM",
+        "title": "📌2026년 마지막 달, 12월 전시 추천 4곳파리로 간 화가들부터 AI 아티스트까지",
+        "channel": "아츠앤트래블"
+      },
+      "submittedAt": "2026-12-06T00:46:43.917Z"
+    },
+    {
+      "id": "사운드는-언제나-살아있다-서울시립-북서울미술관-dlv5",
+      "title": "사운드는 언제나 살아있다",
+      "artist": "<UNKNOWN>",
+      "venue": "서울시립 북서울미술관",
+      "address": "서울특별시 노원구 동일로 1238",
+      "color": "#B23A56",
+      "colorSoft": "#F9E1E7",
+      "lat": 37.6409659,
+      "lng": 127.0667885,
+      "period": {
+        "start": "2026-12-10",
+        "end": "2027-03-21"
+      },
+      "hours": null,
+      "closedDay": "",
+      "nightOpen": null,
+      "admission": null,
+      "transit": {
+        "text": "약 50분",
+        "note": "건대입구 기준 직선거리 추정치(자동 등록, 실제 대중교통 경로 아님)"
+      },
+      "features": [],
+      "videoHighlights": [],
+      "artistIntro": null,
+      "video": {
+        "url": "https://www.youtube.com/watch?v=j585e7O0fVM",
+        "title": "📌2026년 마지막 달, 12월 전시 추천 4곳파리로 간 화가들부터 AI 아티스트까지",
+        "channel": "아츠앤트래블"
+      },
+      "submittedAt": "2026-12-06T00:46:44.719Z"
     }
   ]
 }
