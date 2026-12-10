@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06",
+  "generatedAt": "2026-12-10",
   "origin": {
     "hospital": "건국대학교병원 (서울 광진구 화양동, 건대입구역 인근)",
     "lat": 37.5407,
@@ -2156,6 +2156,76 @@
         "channel": "아츠앤트래블"
       },
       "submittedAt": "2026-12-06T00:46:44.719Z"
+    },
+    {
+      "id": "김병종의-작은-그림들-그-속삭임-남원시립김병종미술관-l1w8",
+      "title": "《김병종의 작은 그림들, 그 속삭임》",
+      "artist": "김병종",
+      "venue": "남원시립김병종미술관",
+      "address": "전북특별자치도 남원시 함파우길 65-14",
+      "color": "#A8802A",
+      "colorSoft": "#F7EFDD",
+      "lat": 35.3987065,
+      "lng": 127.3895546,
+      "period": {
+        "start": "2026-12-10",
+        "end": "2027-05-09"
+      },
+      "hours": null,
+      "closedDay": "",
+      "nightOpen": null,
+      "admission": "무료",
+      "transit": {
+        "text": "약 860분",
+        "note": "건대입구 기준 직선거리 추정치(자동 등록, 실제 대중교통 경로 아님)"
+      },
+      "features": [
+        "인간과 자연이 어우러지는 작품",
+        "생명의 소중함과 공존의 의미"
+      ],
+      "videoHighlights": [],
+      "artistIntro": "한국화의 새로운 세계를 펼치는 작가로, 대표작인 「화첩기행」을 포함한 작품 전시",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=SHakFnk-lhc",
+        "title": "15만 명 다녀간 핫한 미술관, 내일 새롭게 열립니다 ㄷㄷ",
+        "channel": "널 위한 문화예술"
+      },
+      "submittedAt": "2026-12-10T00:46:40.497Z"
+    },
+    {
+      "id": "제1회-김병종미술상-수상작가전-윤진미-바다-제비-남원시립김병종미술관-t5ba",
+      "title": "제1회 김병종미술상 수상작가전 《윤진미: 바다 제비》",
+      "artist": "윤진미",
+      "venue": "남원시립김병종미술관",
+      "address": "전북특별자치도 남원시 함파우길 65-14",
+      "color": "#7C6BC4",
+      "colorSoft": "#EDE9FB",
+      "lat": 35.3987065,
+      "lng": 127.3895546,
+      "period": {
+        "start": "2026-12-10",
+        "end": "2027-05-09"
+      },
+      "hours": null,
+      "closedDay": "",
+      "nightOpen": null,
+      "admission": "무료",
+      "transit": {
+        "text": "약 860분",
+        "note": "건대입구 기준 직선거리 추정치(자동 등록, 실제 대중교통 경로 아님)"
+      },
+      "features": [
+        "개인의 삶과 공동체의 디아스포라",
+        "동시대 사회의 모습을 새롭게 바라보는 관점"
+      ],
+      "videoHighlights": [],
+      "artistIntro": "제1회 김병종미술상 수상 작가",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=SHakFnk-lhc",
+        "title": "15만 명 다녀간 핫한 미술관, 내일 새롭게 열립니다 ㄷㄷ",
+        "channel": "널 위한 문화예술"
+      },
+      "submittedAt": "2026-12-10T00:46:41.411Z"
     }
   ]
 }
