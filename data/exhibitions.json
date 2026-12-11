@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10",
+  "generatedAt": "2026-12-11",
   "origin": {
     "hospital": "건국대학교병원 (서울 광진구 화양동, 건대입구역 인근)",
     "lat": 37.5407,
@@ -2226,6 +2226,39 @@
         "channel": "널 위한 문화예술"
       },
       "submittedAt": "2026-12-10T00:46:41.411Z"
+    },
+    {
+      "id": "조덕현-전-므네모시네-기억의-강-구하우스미술관-본관-및-별관-전시실-m12a",
+      "title": "조덕현 전: 므네모시네-기억의 강",
+      "artist": "조덕현",
+      "venue": "구하우스미술관 본관 및 별관 전시실",
+      "address": null,
+      "color": "#C9426F",
+      "colorSoft": "#FCE9F0",
+      "lat": null,
+      "lng": null,
+      "period": {
+        "start": "2026-10-14",
+        "end": "2027-02-14"
+      },
+      "hours": null,
+      "closedDay": "",
+      "nightOpen": null,
+      "admission": null,
+      "transit": null,
+      "features": [
+        "일제강점기와 한국전쟁을 거친 가족의 이야기",
+        "가로 8m에 달하는 대형 신작",
+        "연필과 콘테로 그린 흑백사진 재현"
+      ],
+      "videoHighlights": [],
+      "artistIntro": null,
+      "video": {
+        "url": "https://www.youtube.com/watch?v=0ehMdm6f9Lw",
+        "title": "이거 연필로 그린 그림입니다... ㄷㄷ",
+        "channel": "널 위한 문화예술"
+      },
+      "submittedAt": "2026-12-11T00:46:38.784Z"
     }
   ]
 }
