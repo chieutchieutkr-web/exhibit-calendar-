@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22",
+  "generatedAt": "2026-12-23",
   "origin": {
     "hospital": "건국대학교병원 (서울 광진구 화양동, 건대입구역 인근)",
     "lat": 37.5407,
@@ -2303,6 +2303,73 @@
         "channel": "아츠앤트래블"
       },
       "submittedAt": "2026-12-22T00:46:42.731Z"
+    },
+    {
+      "id": "해리포터-호그와트-특별전-성수-더서울라이티움-서울숲-갤러리아포레-지-2층-afeh",
+      "title": "해리포터 호그와트 특별전",
+      "artist": "<UNKNOWN>",
+      "venue": "성수 더서울라이티움 (서울숲 갤러리아포레 지 2층)",
+      "address": "성수 더서울라이티움 (서울숲 갤러리아포레 지 2층)",
+      "color": "#D4653A",
+      "colorSoft": "#FCEDE5",
+      "lat": 37.5455898,
+      "lng": 127.0428429,
+      "period": {
+        "start": "2026-12-17",
+        "end": "2027-06-20"
+      },
+      "hours": "10:00–19:00 (입장 마감 18:00)",
+      "closedDay": "",
+      "nightOpen": null,
+      "admission": null,
+      "transit": {
+        "text": "약 20분",
+        "note": "건대입구 기준 직선거리 추정치(자동 등록, 실제 대중교통 경로 아님)"
+      },
+      "features": [],
+      "videoHighlights": [],
+      "artistIntro": null,
+      "video": {
+        "url": "https://www.youtube.com/watch?v=QONo79oWNFk",
+        "title": "'무려 630평' 놓치면 후회할 해리포터 호그와트 특별전",
+        "channel": "널 위한 문화예술"
+      },
+      "submittedAt": "2026-12-23T00:46:38.496Z"
+    },
+    {
+      "id": "미라-봉인된-신비-예술의전당-서울서예박물관-9qgu",
+      "title": "미라, 봉인된 신비",
+      "artist": "<UNKNOWN>",
+      "venue": "예술의전당 서울서예박물관",
+      "address": "서울특별시 서초구 남부순환로 2406",
+      "color": "#3F7F79",
+      "colorSoft": "#E6F2F0",
+      "lat": 37.4782657,
+      "lng": 127.0118321,
+      "period": {
+        "start": "2026-12-11",
+        "end": "2027-04-11"
+      },
+      "hours": "10:00 ~ 19:00 (입장마감 18:00)",
+      "closedDay": "매주 월요일",
+      "nightOpen": null,
+      "admission": null,
+      "transit": {
+        "text": "약 40분",
+        "note": "건대입구 기준 직선거리 추정치(자동 등록, 실제 대중교통 경로 아님)"
+      },
+      "features": [
+        "고대 이집트 유물 149점",
+        "뉴욕 브루클린박물관 소장"
+      ],
+      "videoHighlights": [],
+      "artistIntro": null,
+      "video": {
+        "url": "https://www.youtube.com/watch?v=eVMhoYoJM4Q",
+        "title": "보자마자 오싹합니다..😱 역대급 미라 전시 등장",
+        "channel": "널 위한 문화예술"
+      },
+      "submittedAt": "2026-12-23T00:46:41.435Z"
     }
   ]
 }
