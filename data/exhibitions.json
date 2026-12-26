@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25",
+  "generatedAt": "2026-12-26",
   "origin": {
     "hospital": "건국대학교병원 (서울 광진구 화양동, 건대입구역 인근)",
     "lat": 37.5407,
@@ -2487,6 +2487,139 @@
         "channel": "널 위한 문화예술"
       },
       "submittedAt": "2026-12-25T00:46:46.298Z"
+    },
+    {
+      "id": "보티첼리-르네상스의-서막을-열다-한가람미술관-1층-bgcs",
+      "title": "보티첼리, 르네상스의 서막을 열다",
+      "artist": "보티첼리",
+      "venue": "한가람미술관 1층",
+      "address": "예술의전당",
+      "color": "#3F7F79",
+      "colorSoft": "#E6F2F0",
+      "lat": 37.4803295,
+      "lng": 127.014255,
+      "period": {
+        "start": "2027-01-22",
+        "end": "2027-05-30"
+      },
+      "hours": null,
+      "closedDay": "",
+      "nightOpen": null,
+      "admission": "얼리버드 1만 6천 원(정가 2만 5천 원)",
+      "transit": {
+        "text": "약 40분",
+        "note": "건대입구 기준 직선거리 추정치(자동 등록, 실제 대중교통 경로 아님)"
+      },
+      "features": [
+        "보티첼리 10점을 포함한 르네상스 작품 51점"
+      ],
+      "videoHighlights": [],
+      "artistIntro": null,
+      "video": {
+        "url": "https://www.youtube.com/watch?v=85vp8yKD3-E",
+        "title": "📌1월 서울, 모네·반 고흐·보티첼리가 온다 + 전시 캘린더👏",
+        "channel": "아츠앤트래블"
+      },
+      "submittedAt": "2026-12-26T00:46:41.247Z"
+    },
+    {
+      "id": "새로운-지평-모네에서-몬드리안까지-한가람미술관-2층-s9go",
+      "title": "새로운 지평: 모네에서 몬드리안까지",
+      "artist": "클로드 모네, 빈센트 반 고흐, 에드가 드가 외",
+      "venue": "한가람미술관 2층",
+      "address": "예술의전당",
+      "color": "#6E4E7E",
+      "colorSoft": "#F1E9F5",
+      "lat": 37.4803295,
+      "lng": 127.014255,
+      "period": {
+        "start": "2027-01-28",
+        "end": "2027-05-30"
+      },
+      "hours": null,
+      "closedDay": "",
+      "nightOpen": null,
+      "admission": null,
+      "transit": {
+        "text": "약 40분",
+        "note": "건대입구 기준 직선거리 추정치(자동 등록, 실제 대중교통 경로 아님)"
+      },
+      "features": [
+        "네덜란드 보이만스 판뵈닝언 미술관 소장품전",
+        "모네 〈양귀비 들판〉, 반 고흐 〈아르망 룰랭의 초상〉, 드가 〈열네 살의 어린 무용수〉"
+      ],
+      "videoHighlights": [],
+      "artistIntro": null,
+      "video": {
+        "url": "https://www.youtube.com/watch?v=85vp8yKD3-E",
+        "title": "📌1월 서울, 모네·반 고흐·보티첼리가 온다 + 전시 캘린더👏",
+        "channel": "아츠앤트래블"
+      },
+      "submittedAt": "2026-12-26T00:46:42.175Z"
+    },
+    {
+      "id": "블랙-큐브-한가람미술관-3층-5snt",
+      "title": "블랙 큐브",
+      "artist": "최우람, 양정욱, 신미경, 노진아, 노상호, 박성준, 사일로랩, 설은아",
+      "venue": "한가람미술관 3층",
+      "address": "예술의전당",
+      "color": "#2D6E8E",
+      "colorSoft": "#E1EDF2",
+      "lat": 37.4803295,
+      "lng": 127.014255,
+      "period": {
+        "start": "2027-01-23",
+        "end": "2027-05-30"
+      },
+      "hours": null,
+      "closedDay": "",
+      "nightOpen": null,
+      "admission": null,
+      "transit": {
+        "text": "약 40분",
+        "note": "건대입구 기준 직선거리 추정치(자동 등록, 실제 대중교통 경로 아님)"
+      },
+      "features": [],
+      "videoHighlights": [],
+      "artistIntro": null,
+      "video": {
+        "url": "https://www.youtube.com/watch?v=85vp8yKD3-E",
+        "title": "📌1월 서울, 모네·반 고흐·보티첼리가 온다 + 전시 캘린더👏",
+        "channel": "아츠앤트래블"
+      },
+      "submittedAt": "2026-12-26T00:46:42.937Z"
+    },
+    {
+      "id": "대런-아몬드-day-by-day-화이트큐브-서울-rsof",
+      "title": "대런 아몬드: Day by Day",
+      "artist": "대런 아몬드",
+      "venue": "화이트큐브 서울",
+      "address": "서울특별시 종로구 종로12길 23",
+      "color": "#C9426F",
+      "colorSoft": "#FCE9F0",
+      "lat": 37.5689352,
+      "lng": 126.9858869,
+      "period": {
+        "start": "2027-01-20",
+        "end": "2027-03-06"
+      },
+      "hours": null,
+      "closedDay": "",
+      "nightOpen": null,
+      "admission": null,
+      "transit": {
+        "text": "약 40분",
+        "note": "건대입구 기준 직선거리 추정치(자동 등록, 실제 대중교통 경로 아님)"
+      },
+      "features": [],
+      "videoHighlights": [],
+      "artistIntro": null,
+      "video": {
+        "url": "https://www.youtube.com/watch?v=85vp8yKD3-E",
+        "title": "📌1월 서울, 모네·반 고흐·보티첼리가 온다 + 전시 캘린더👏",
+        "channel": "아츠앤트래블"
+      },
+      "submittedAt": "2026-12-26T00:46:43.755Z"
     }
   ]
 }
