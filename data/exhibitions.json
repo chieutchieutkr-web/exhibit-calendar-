@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26",
+  "generatedAt": "2026-12-28",
   "origin": {
     "hospital": "건국대학교병원 (서울 광진구 화양동, 건대입구역 인근)",
     "lat": 37.5407,
@@ -2620,6 +2620,262 @@
         "channel": "아츠앤트래블"
       },
       "submittedAt": "2026-12-26T00:46:43.755Z"
+    },
+    {
+      "id": "보티첼리와-우피치-미술관-예술의전당-wam8",
+      "title": "보티첼리와 우피치 미술관",
+      "artist": "보티첼리",
+      "venue": "예술의전당",
+      "address": "서울특별시 서초구 남부순환로 2406",
+      "color": "#B08968",
+      "colorSoft": "#F3EAE0",
+      "lat": 37.4785361,
+      "lng": 127.0107423,
+      "period": {
+        "start": "2027-01-22",
+        "end": "2027-05-30"
+      },
+      "hours": null,
+      "closedDay": "",
+      "nightOpen": null,
+      "admission": null,
+      "transit": {
+        "text": "약 45분",
+        "note": "건대입구 기준 직선거리 추정치(자동 등록, 실제 대중교통 경로 아님)"
+      },
+      "features": [],
+      "videoHighlights": [],
+      "artistIntro": null,
+      "video": {
+        "url": "https://www.youtube.com/watch?v=wj1C0IZM95c",
+        "title": "📌올해의 전시 TOP3 + 2027 전시 캘린더",
+        "channel": "아츠앤트래블"
+      },
+      "submittedAt": "2026-12-28T00:46:41.959Z"
+    },
+    {
+      "id": "보이만스-미술관-모네에서-몬드리안까지-예술의전당-0tf2",
+      "title": "보이만스 미술관, 모네에서 몬드리안까지",
+      "artist": "모네, 몬드리안",
+      "venue": "예술의전당",
+      "address": "서울특별시 서초구 남부순환로 2406",
+      "color": "#5C8A3A",
+      "colorSoft": "#EAF1E2",
+      "lat": 37.4785361,
+      "lng": 127.0107423,
+      "period": {
+        "start": "2027-01-28",
+        "end": "2027-05-30"
+      },
+      "hours": null,
+      "closedDay": "",
+      "nightOpen": null,
+      "admission": null,
+      "transit": {
+        "text": "약 45분",
+        "note": "건대입구 기준 직선거리 추정치(자동 등록, 실제 대중교통 경로 아님)"
+      },
+      "features": [],
+      "videoHighlights": [],
+      "artistIntro": null,
+      "video": {
+        "url": "https://www.youtube.com/watch?v=wj1C0IZM95c",
+        "title": "📌올해의 전시 TOP3 + 2027 전시 캘린더",
+        "channel": "아츠앤트래블"
+      },
+      "submittedAt": "2026-12-28T00:46:42.853Z"
+    },
+    {
+      "id": "가브리엘-오로즈코-리움-9rb9",
+      "title": "가브리엘 오로즈코",
+      "artist": "가브리엘 오로즈코",
+      "venue": "리움",
+      "address": "부산광역시 북구 중리로 97 카엘리움",
+      "color": "#7A6A4E",
+      "colorSoft": "#F0EBE0",
+      "lat": 35.2137703,
+      "lng": 129.0451799,
+      "period": {
+        "start": "2027-03-02",
+        "end": "2027-07-04"
+      },
+      "hours": null,
+      "closedDay": "",
+      "nightOpen": null,
+      "admission": null,
+      "transit": {
+        "text": "약 1120분",
+        "note": "건대입구 기준 직선거리 추정치(자동 등록, 실제 대중교통 경로 아님)"
+      },
+      "features": [],
+      "videoHighlights": [],
+      "artistIntro": null,
+      "video": {
+        "url": "https://www.youtube.com/watch?v=wj1C0IZM95c",
+        "title": "📌올해의 전시 TOP3 + 2027 전시 캘린더",
+        "channel": "아츠앤트래블"
+      },
+      "submittedAt": "2026-12-28T00:46:43.671Z"
+    },
+    {
+      "id": "권영우-리움-reep",
+      "title": "권영우",
+      "artist": "권영우",
+      "venue": "리움",
+      "address": "부산광역시 북구 중리로 97 카엘리움",
+      "color": "#6E4E7E",
+      "colorSoft": "#F1E9F5",
+      "lat": 35.2137703,
+      "lng": 129.0451799,
+      "period": {
+        "start": "2027-03-02",
+        "end": "2027-06-06"
+      },
+      "hours": null,
+      "closedDay": "",
+      "nightOpen": null,
+      "admission": null,
+      "transit": {
+        "text": "약 1120분",
+        "note": "건대입구 기준 직선거리 추정치(자동 등록, 실제 대중교통 경로 아님)"
+      },
+      "features": [],
+      "videoHighlights": [],
+      "artistIntro": null,
+      "video": {
+        "url": "https://www.youtube.com/watch?v=wj1C0IZM95c",
+        "title": "📌올해의 전시 TOP3 + 2027 전시 캘린더",
+        "channel": "아츠앤트래블"
+      },
+      "submittedAt": "2026-12-28T00:46:44.448Z"
+    },
+    {
+      "id": "분청-자유-호암미술관-u4rc",
+      "title": "분청, 자유",
+      "artist": "<UNKNOWN>",
+      "venue": "호암미술관",
+      "address": "경기도 용인시 처인구 포곡읍 에버랜드로562번길 38",
+      "color": "#5C8A3A",
+      "colorSoft": "#EAF1E2",
+      "lat": 37.2945236,
+      "lng": 127.1916074,
+      "period": {
+        "start": "2027-03-23",
+        "end": "2027-06-13"
+      },
+      "hours": null,
+      "closedDay": "",
+      "nightOpen": null,
+      "admission": null,
+      "transit": {
+        "text": "약 115분",
+        "note": "건대입구 기준 직선거리 추정치(자동 등록, 실제 대중교통 경로 아님)"
+      },
+      "features": [],
+      "videoHighlights": [],
+      "artistIntro": null,
+      "video": {
+        "url": "https://www.youtube.com/watch?v=wj1C0IZM95c",
+        "title": "📌올해의 전시 TOP3 + 2027 전시 캘린더",
+        "channel": "아츠앤트래블"
+      },
+      "submittedAt": "2026-12-28T00:46:45.260Z"
+    },
+    {
+      "id": "로스코에서-리히터까지-국립현대미술관-서울-6gba",
+      "title": "로스코에서 리히터까지",
+      "artist": "로스코, 리히터",
+      "venue": "국립현대미술관 서울",
+      "address": "서울특별시 종로구 삼청로 30",
+      "color": "#3F7F79",
+      "colorSoft": "#E6F2F0",
+      "lat": 37.5787817,
+      "lng": 126.9800492,
+      "period": {
+        "start": "2027-03-26",
+        "end": "2027-07-11"
+      },
+      "hours": null,
+      "closedDay": "",
+      "nightOpen": null,
+      "admission": null,
+      "transit": {
+        "text": "약 45분",
+        "note": "건대입구 기준 직선거리 추정치(자동 등록, 실제 대중교통 경로 아님)"
+      },
+      "features": [],
+      "videoHighlights": [],
+      "artistIntro": null,
+      "video": {
+        "url": "https://www.youtube.com/watch?v=wj1C0IZM95c",
+        "title": "📌올해의 전시 TOP3 + 2027 전시 캘린더",
+        "channel": "아츠앤트래블"
+      },
+      "submittedAt": "2026-12-28T00:46:46.041Z"
+    },
+    {
+      "id": "트레이시-에민-호암미술관-dn5c",
+      "title": "트레이시 에민",
+      "artist": "트레이시 에민",
+      "venue": "호암미술관",
+      "address": "경기도 용인시 처인구 포곡읍 에버랜드로562번길 38",
+      "color": "#C9426F",
+      "colorSoft": "#FCE9F0",
+      "lat": 37.2945236,
+      "lng": 127.1916074,
+      "period": {
+        "start": "2027-07-27",
+        "end": "2027-11-07"
+      },
+      "hours": null,
+      "closedDay": "",
+      "nightOpen": null,
+      "admission": null,
+      "transit": {
+        "text": "약 115분",
+        "note": "건대입구 기준 직선거리 추정치(자동 등록, 실제 대중교통 경로 아님)"
+      },
+      "features": [],
+      "videoHighlights": [],
+      "artistIntro": null,
+      "video": {
+        "url": "https://www.youtube.com/watch?v=wj1C0IZM95c",
+        "title": "📌올해의 전시 TOP3 + 2027 전시 캘린더",
+        "channel": "아츠앤트래블"
+      },
+      "submittedAt": "2026-12-28T00:46:46.824Z"
+    },
+    {
+      "id": "김수자-리움-9w2g",
+      "title": "김수자",
+      "artist": "김수자",
+      "venue": "리움",
+      "address": "부산광역시 북구 중리로 97 카엘리움",
+      "color": "#3F7F79",
+      "colorSoft": "#E6F2F0",
+      "lat": 35.2137703,
+      "lng": 129.0451799,
+      "period": {
+        "start": "2027-09-11",
+        "end": "2028-06-30"
+      },
+      "hours": null,
+      "closedDay": "",
+      "nightOpen": null,
+      "admission": null,
+      "transit": {
+        "text": "약 1120분",
+        "note": "건대입구 기준 직선거리 추정치(자동 등록, 실제 대중교통 경로 아님)"
+      },
+      "features": [],
+      "videoHighlights": [],
+      "artistIntro": null,
+      "video": {
+        "url": "https://www.youtube.com/watch?v=wj1C0IZM95c",
+        "title": "📌올해의 전시 TOP3 + 2027 전시 캘린더",
+        "channel": "아츠앤트래블"
+      },
+      "submittedAt": "2026-12-28T00:46:47.572Z"
     }
   ]
 }
