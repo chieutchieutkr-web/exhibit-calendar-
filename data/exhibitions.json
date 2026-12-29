@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28",
+  "generatedAt": "2026-12-29",
   "origin": {
     "hospital": "건국대학교병원 (서울 광진구 화양동, 건대입구역 인근)",
     "lat": 37.5407,
@@ -2876,6 +2876,70 @@
         "channel": "아츠앤트래블"
       },
       "submittedAt": "2026-12-28T00:46:47.572Z"
+    },
+    {
+      "id": "우피치미술관-특별전-보티첼리-예술의전당-한가람미술관-5rbw",
+      "title": "우피치미술관 특별전: 보티첼리",
+      "artist": "보티첼리",
+      "venue": "예술의전당 한가람미술관",
+      "address": "서울특별시 서초구 남부순환로 2406 예술의전당 한가람미술관",
+      "color": "#7C6BC4",
+      "colorSoft": "#EDE9FB",
+      "lat": 37.4803295,
+      "lng": 127.014255,
+      "period": {
+        "start": "2027-01-22",
+        "end": "2027-05-30"
+      },
+      "hours": null,
+      "closedDay": "",
+      "nightOpen": null,
+      "admission": null,
+      "transit": {
+        "text": "약 40분",
+        "note": "건대입구 기준 직선거리 추정치(자동 등록, 실제 대중교통 경로 아님)"
+      },
+      "features": [],
+      "videoHighlights": [],
+      "artistIntro": null,
+      "video": {
+        "url": "https://www.youtube.com/watch?v=V4b0WGjhLyM",
+        "title": "📌델보, 샤갈, 쿠사마, 호크니를 단 5천 원에?!",
+        "channel": "아츠앤트래블"
+      },
+      "submittedAt": "2026-12-29T00:46:43.255Z"
+    },
+    {
+      "id": "새로운-지평-모네에서-몬드리안까지-예술의전당-한가람미술관-e8tl",
+      "title": "새로운 지평: 모네에서 몬드리안까지",
+      "artist": "<UNKNOWN>",
+      "venue": "예술의전당 한가람미술관",
+      "address": "서울특별시 서초구 남부순환로 2406 예술의전당 한가람미술관",
+      "color": "#B08968",
+      "colorSoft": "#F3EAE0",
+      "lat": 37.4803295,
+      "lng": 127.014255,
+      "period": {
+        "start": "2027-01-28",
+        "end": "2027-05-30"
+      },
+      "hours": null,
+      "closedDay": "",
+      "nightOpen": null,
+      "admission": null,
+      "transit": {
+        "text": "약 40분",
+        "note": "건대입구 기준 직선거리 추정치(자동 등록, 실제 대중교통 경로 아님)"
+      },
+      "features": [],
+      "videoHighlights": [],
+      "artistIntro": null,
+      "video": {
+        "url": "https://www.youtube.com/watch?v=V4b0WGjhLyM",
+        "title": "📌델보, 샤갈, 쿠사마, 호크니를 단 5천 원에?!",
+        "channel": "아츠앤트래블"
+      },
+      "submittedAt": "2026-12-29T00:46:44.177Z"
     }
   ]
 }
